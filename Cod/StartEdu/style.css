@@ -1,0 +1,24 @@
+body {
+    background-color: #0a74da;
+    color: #333;
+    font-family: Poppins;
+
+}
+img {
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+}
+.sociais {
+    width: 5px;
+    height: 5px;
+    border-radius: 5px;
+}
+
+
+.card {
+    border-radius: 10px;
+    
+
+
+}
